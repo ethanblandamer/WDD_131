@@ -384,6 +384,26 @@ header {
    Gallery Page
 ========================= */
 
+.cake_card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    justify-content: center;
+    max-width: 100%;
+    padding: 3em;
+    background-color: #dfd0dc;
+}
+
+.cake_card img{
+    justify-self: center;
+    max-width: 40%;
+    margin: 3em;
+    border: 8px solid #180934;
+    border-radius: 10%;
+}
+
+/* 
 .page-banner {
     padding: 3rem 0 2em;
     text-align: center;
@@ -405,7 +425,7 @@ header {
     padding-bottom: 3em;
 }
 
-.cake-card {
+.cake_card {
     background-color: var(--white);
     border-radius: 1em;
     box-shadow: var(--shadow);
@@ -452,7 +472,7 @@ header {
 
 .gallery-callout p {
     color: var(--light-text);
-}
+} */
 
 /* =========================
    Footer
@@ -501,38 +521,10 @@ header {
 }
 
 /* =========================
-   Tablet Layout
-========================= */
-
-@media (min-width:  forty-rem) {
-    .site-header {
-        flex-direction: row;
-    }
-
-    .order-form {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 2em;
-    }
-
-    .form-group--full,
-    .form-submit {
-        grid-column: 1 / -1;
-    }
-
-    .gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .footer-content {
-        grid-template-columns: 2fr 1fr 1fr;
-    }
-}
-
-/* =========================
    Desktop Layout
 ========================= */
 
-@media (min-width: 64rem) {
+@media (min-width: 700px) {
     .about-section {
         grid-template-columns: 1fr 1fr;
         min-height: 28em;
