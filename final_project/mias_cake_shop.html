@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mia's Cake Shop</title>
+    <link rel="stylesheet" href="mias_cake_shop.css">
+    <script src="mias_cake_shop.js" defer></script>
+</head>
+<body>
+    <header >
+        <a class="logo-link" href="index.html">
+            <img src="photos/Pastel Cupcake Bakery Logo.png" alt="Mia's Cake Shop logo">
+        </a>
+        <h1 class="site-heading">Mia's Cake Shop</h1>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="active-link" href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="#order-form">Order a Cake</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Handmade with love</p>
+                <h1>Beautiful cakes for every celebration</h1>
+                <p>
+                    Welcome to Mia's Cake Shop. Browse handmade cakes created
+                    for birthdays, weddings, holidays, and every special moment.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button button-primary" href="gallery.html">
+                        View More Cakes
+                    </a>
+
+                    <a class="button button-secondary" href="#order-form">
+                        Order a Cake
+                    </a>
+                </div>
+            </div>
+
+            <!-- Carousel container for future JavaScript -->
+            <section class="carousel" aria-label="Featured cakes">
+                <div class="carousel__track">
+                    <article class="carousel__slide carousel__slide--active">
+                        <img src="images/cake-1.jpg" alt="Decorated birthday cake">
+                        <div class="carousel__caption">
+                            <h2>Birthday Cakes</h2>
+                            <p>Personalized cakes made for memorable birthdays.</p>
+                        </div>
+                    </article>
+
+                    <article class="carousel__slide">
+                        <img src="images/cake-2.jpg" alt="Elegant wedding cake">
+                        <div class="carousel__caption">
+                            <h2>Wedding Cakes</h2>
+                            <p>Elegant designs created for your special day.</p>
+                        </div>
+                    </article>
+
+                    <article class="carousel__slide">
+                        <img src="images/cake-3.jpg" alt="Colorful celebration cake">
+                        <div class="carousel__caption">
+                            <h2>Custom Cakes</h2>
+                            <p>Unique cakes designed around your ideas.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- JavaScript can later connect these buttons to the slides -->
+                <div class="carousel__controls">
+                    <button class="carousel__button" type="button"
+                            data-carousel="previous" aria-label="Previous cake">
+                        &#10094;
+                    </button>
+
+                    <div class="carousel__dots" aria-label="Choose a featured cake">
+                        <button class="carousel__dot carousel__dot--active"
+                                type="button" data-slide="0"
+                                aria-label="Show cake 1"></button>
+                        <button class="carousel__dot"
+                                type="button" data-slide="1"
+                                aria-label="Show cake 2"></button>
+                        <button class="carousel__dot"
+                                type="button" data-slide="2"
+                                aria-label="Show cake 3"></button>
+                    </div>
+
+                    <button class="carousel__button" type="button"
+                            data-carousel="next" aria-label="Next cake">
+                        &#10095;
+                    </button>
+                </div>
+            </section>
+        </section>
+
+        <section class="about-section page-section">
+            <div class="about-image">
+                <img src="photos/IMG_20260629_121959.jpg" alt="The kitchen where cakes are made">
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">Made from scratch</p>
+                <h2>Welcome to our kitchen</h2>
+                <p>
+                    Every cake is carefully prepared in our kitchen using
+                    quality ingredients and plenty of attention to detail.
+                    From simple treats to elaborate designs, each cake is made
+                    to help make your celebration special.
+                </p>
+            </div>
+        </section>
+
+        <section class="about-section about-section--reverse page-section">
+            <div class="about-image">
+                <img src="photos/IMG_20260629_122000 (1).jpg" alt="Mia decorating a cake">
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">Meet the baker</p>
+                <h2>Hi, I'm Mia</h2>
+                <p>
+                    I love creating cakes that are as unique as the people
+                    celebrating them. Tell me about your event, your favorite
+                    flavors, and your ideas, and I will help create a cake
+                    made just for you.
+                </p>
+            </div>
+        </section>
+
+        <section class="order-section page-section" id="order-form">
+            <div class="section-heading">
+                <p class="eyebrow">Let's create something sweet</p>
+                <h2>Request a Cake</h2>
+                <p>
+                    Complete the form below and Mia will contact you about
+                    your custom cake.
+                </p>
+            </div>
+
+            <!-- This section can later be placed inside a dialog/modal with JavaScript -->
+            <form class="order-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="customer-name">Name</label>
+                    <input type="text" id="customer-name" name="customer-name"
+                           placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email</label>
+                    <input type="email" id="customer-email" name="customer-email"
+                           placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number</label>
+                    <input type="tel" id="customer-phone" name="customer-phone"
+                           placeholder="555-555-5555">
+                </div>
+
+                <div class="form-group">
+                    <label for="pickup-date">Preferred Pickup Date</label>
+                    <input type="date" id="pickup-date" name="pickup-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cake-type">Type of Cake</label>
+                    <select id="cake-type" name="cake-type" required>
+                        <option value="">Select a cake type</option>
+                        <option value="birthday">Birthday Cake</option>
+                        <option value="wedding">Wedding Cake</option>
+                        <option value="cupcakes">Cupcakes</option>
+                        <option value="custom">Custom Cake</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-group--full">
+                    <label for="cake-details">Cake Details</label>
+                    <textarea id="cake-details" name="cake-details"
+                              rows="5"
+                              placeholder="Tell us about flavors, colors, decorations, and serving size."></textarea>
+                </div>
+
+                <button class="button button-primary form-submit" type="submit">
+                    Submit Request
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div>
+                <h2>Mia's Cake Shop</h2>
+                <p>Handmade cakes for life's sweetest moments.</p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>
+                    <a href="mailto:mia@example.com">mia@example.com</a>
+                </p>
+                <p>
+                    <a href="tel:5555555555">(555) 555-5555</a>
+                </p>
+            </div>
+
+            <div>
+                <h3>Follow Along</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Mia's Cake Shop
+        </p>
+    </footer>
+</body>
+</html>
+
+
+
+        <!-- <h2>The Chef</h2>
+        <p>Marissa Blandamer is a mom of three childern 
+            and has been baking cakes for over fifteen years.</p>
+
+        <h2>The Shop</h2>
+        <p>Marissa bakes cakes out of her home kitchen. 
+            The kitchen contains a large six burner stove, a double oven, 
+            a Kitchen Aid mixer, as well as lots of counter space.</p> -->

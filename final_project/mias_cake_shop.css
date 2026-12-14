@@ -1,0 +1,560 @@
+/* =========================
+   Color Palette
+========================= */
+
+:root {
+    --primary: #f5e7e0;
+    --secondary: #180934;
+    --accent-light: #eed e f8;
+    --accent: #7a4c29;
+    --white: #ffffff;
+    --light-text: #625a66;
+    --border: #dfd0dc;
+    --shadow: 0 0.5rem 1.5rem rgba(24, 9, 52, 0.12);
+}
+
+/* =========================
+   Base Styles
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--primary);
+    color: var(--secondary);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.page-section,
+.hero,
+.page-banner,
+.gallery-grid,
+.gallery-callout {
+    width: min(92%, 75rem);
+    margin: 0 auto;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.85em;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.3rem, 8vw, 4.8rem);
+}
+
+h2 {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+p {
+    margin-bottom: 1em;
+}
+
+/* =========================
+   Header and Navigation
+========================= */
+
+header {
+    background-color: var(--secondary);
+    color: var(--white);
+    display: flex;
+    gap: 1em;
+    justify-content: space-between;
+    padding: 3em 4%;
+}
+
+.site-heading{
+    align-self: center;
+}
+
+.logo-link {
+    align-items: left;
+    display: flex;
+    font-size: 1.3em;
+    font-weight: bold;
+    gap: 0.6em;
+    padding: 0.7em;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.logo-link img {
+    height: 6em;
+    object-fit: contain;
+    width: 6em;
+}
+
+.site-nav {
+    align-items: end;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    justify-content: center;
+}
+
+.site-nav a {
+    border-bottom: 2px solid transparent;
+    padding: 0.25em 0;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav .active-link {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.button {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    display: inline-block;
+    font-weight: bold;
+    padding: 0.75rem 1.25em;
+    text-align: center;
+    transition: background-color 0.2s ease, color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button-primary {
+    background-color: var(--accent);
+    color: var(--white);
+}
+
+.button-primary:hover {
+    background-color: var(--secondary);
+}
+
+.button-secondary {
+    border-color: var(--secondary);
+    color: var(--secondary);
+}
+
+.button-secondary:hover {
+    background-color: var(--secondary);
+    color: var(--white);
+}
+
+/* =========================
+   Home Hero
+========================= */
+
+.hero {
+    align-items: center;
+    display: grid;
+    gap: 2em;
+    padding: 3rem 0;
+}
+
+.hero-content h1 {
+    margin: 0.75rem 0 1em;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: var(--light-text);
+    font-size: 1.1em;
+    max-width: 38em;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75em;
+    margin-top: 1.5em;
+}
+
+/* =========================
+   Carousel
+========================= */
+
+.carousel {
+    background-color: var(--white);
+    border-radius: 1em;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.carousel__track {
+    position: relative;
+}
+
+.carousel__slide {
+    display: none;
+    position: relative;
+}
+
+.carousel__slide--active {
+    display: block;
+}
+
+.carousel__slide img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    width: 100%;
+}
+
+.carousel__caption {
+    background: rgba(24, 9, 52, 0.88);
+    bottom: 0;
+    color: var(--white);
+    left: 0;
+    padding: 1em;
+    position: absolute;
+    width: 100%;
+}
+
+.carousel__caption h2 {
+    font-size: 1.4em;
+}
+
+.carousel__caption p {
+    margin-bottom: 0;
+}
+
+.carousel__controls {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 1em;
+}
+
+.carousel__button {
+    background-color: var(--secondary);
+    border: none;
+    border-radius: 50%;
+    color: var(--white);
+    height: 2.25em;
+    width: 2.25em;
+}
+
+.carousel__dots {
+    display: flex;
+    gap: 0.5em;
+}
+
+.carousel__dot {
+    background-color: var(--border);
+    border: none;
+    border-radius: 50%;
+    height: 0.7em;
+    width: 0.7em;
+}
+
+.carousel__dot--active {
+    background-color: var(--accent);
+}
+
+/* =========================
+   About Sections
+========================= */
+
+.about-section {
+    align-items: center;
+    display: grid;
+    gap: 2em;
+    padding: 3rem 0;
+}
+
+.about-image img {
+    border-radius: 1em;
+    height: 100%;
+    max-height: 28em;
+    object-fit: cover;
+    width: 100%;
+}
+
+.about-content {
+    max-width: 35em;
+}
+
+.about-content h2 {
+    margin: 0.5rem 0 1em;
+}
+
+.about-content p:not(.eyebrow) {
+    color: var(--light-text);
+}
+
+.order-section {
+    padding: 3rem 0 4em;
+}
+
+.section-heading {
+    margin: 0 auto 2em;
+    max-width: 40em;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin: 0.5rem 0 1em;
+}
+
+/* =========================
+   Order Form
+========================= */
+
+.order-form {
+    background-color: var(--white);
+    border-radius: 1em;
+    box-shadow: var(--shadow);
+    display: grid;
+    gap: 1em;
+    margin: 0 auto;
+    max-width: 52em;
+    padding: 1.5em;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35em;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    background-color: #fffafa;
+    border: 1px solid var(--border);
+    border-radius: 0.4em;
+    color: var(--secondary);
+    padding: 0.75em;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-submit {
+    border: none;
+    margin-top: 0.5em;
+}
+
+/* =========================
+   Gallery Page
+========================= */
+
+.page-banner {
+    padding: 3rem 0 2em;
+    text-align: center;
+}
+
+.page-banner h1 {
+    margin: 0.5rem 0 1em;
+}
+
+.page-banner > p:last-child {
+    color: var(--light-text);
+    margin: 0 auto;
+    max-width: 38em;
+}
+
+.gallery-grid {
+    display: grid;
+    gap: 1.5em;
+    padding-bottom: 3em;
+}
+
+.cake-card {
+    background-color: var(--white);
+    border-radius: 1em;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.cake-card > img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    width: 100%;
+}
+
+.cake-card__content {
+    padding: 1.25em;
+}
+
+.cake-card__content h2 {
+    font-size: 1.5em;
+    margin-bottom: 0.4em;
+}
+
+.cake-card__flavor {
+    color: var(--accent);
+    font-style: italic;
+    font-weight: bold;
+}
+
+.cake-card__description {
+    color: var(--light-text);
+}
+
+.gallery-callout {
+    background-color: var(--accent-light);
+    border-radius: 1em;
+    margin-bottom: 4em;
+    padding: 2rem 1em;
+    text-align: center;
+}
+
+.gallery-callout h2 {
+    font-size: 2em;
+    margin-bottom: 0.75em;
+}
+
+.gallery-callout p {
+    color: var(--light-text);
+}
+
+/* =========================
+   Footer
+========================= */
+
+.site-footer {
+    background-color: var(--secondary);
+    color: var(--white);
+    padding: 2.5rem 4% 1em;
+}
+
+.footer-content {
+    display: grid;
+    gap: 2em;
+    margin: 0 auto;
+    max-width: 75em;
+}
+
+.site-footer h2,
+.site-footer h3 {
+    color: var(--primary);
+    margin-bottom: 0.5em;
+}
+
+.site-footer p {
+    color: #ddd5e7;
+}
+
+.site-footer a:hover {
+    color: var(--primary);
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3em;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 0.85em;
+    margin: 2rem auto 0;
+    max-width: 75em;
+    padding-top: 1em;
+    text-align: center;
+}
+
+/* =========================
+   Tablet Layout
+========================= */
+
+@media (min-width:  forty-rem) {
+    .site-header {
+        flex-direction: row;
+    }
+
+    .order-form {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 2em;
+    }
+
+    .form-group--full,
+    .form-submit {
+        grid-column: 1 / -1;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+/* =========================
+   Desktop Layout
+========================= */
+
+@media (min-width: 64rem) {
+    .about-section {
+        grid-template-columns: 1fr 1fr;
+        min-height: 28em;
+    }
+
+    /* Made from scratch: text on the left, image on the right */
+    .about-section:not(.about-section--reverse) .about-content {
+        order: 1;
+        justify-self: start;
+    }
+
+    .about-section:not(.about-section--reverse) .about-image {
+        order: 2;
+    }
+
+    /* Meet the baker: image on the left, text on the right */
+    .about-section--reverse .about-image {
+        order: 1;
+    }
+
+    .about-section--reverse .about-content {
+        order: 2;
+        justify-self: end;
+    }
+}
