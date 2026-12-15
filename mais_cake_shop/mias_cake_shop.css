@@ -103,25 +103,32 @@ header {
     padding: 3em 4%;
 }
 
+.header-content {
+    align-items: center;
+    flex-direction: column;
+}
+
 .site-heading{
     align-self: center;
+    text-align: center;
 }
 
 .logo-link {
     align-items: left;
     display: flex;
-    font-size: 1.3em;
-    font-weight: bold;
-    gap: 0.6em;
-    padding: 0.7em;
-    border-radius: 50%;
-    background-color: white;
+    /* gap: 0.6em; */
+    padding: 0.7em, 0.7em;
+    border-radius: 6em;
+    background-color: var(--white);
+    max-width: 30%;
+    aspect-ratio: 1/1;
+    justify-content: center;
 }
 
 .logo-link img {
-    height: 6em;
+    height: auto;
     object-fit: contain;
-    width: 6em;
+    width: 80%;
 }
 
 .site-nav {
@@ -636,12 +643,32 @@ header {
 ========================= */
 
 @media (min-width: 700px) {
+    header {
+        padding: 3em 4%;
+    }
+
+    .logo-link{
+        max-width: 8%;
+    }
+
+    .header-content {
+        display: contents;
+    }
+
+    .site-heading {
+        align-self: center;
+        font-size: clamp(2.3rem, 8vw, 4.8rem);
+    }
+
+    .site-nav {
+        align-items: center;
+    }
+
     .about-section {
         grid-template-columns: 1fr 1fr;
         min-height: 28em;
     }
 
-    /* Made from scratch: text on the left, image on the right */
     .about-section:not(.about-section--reverse) .about-content {
         order: 1;
         justify-self: start;
@@ -651,7 +678,6 @@ header {
         order: 2;
     }
 
-    /* Meet the baker: image on the left, text on the right */
     .about-section--reverse .about-image {
         order: 1;
     }

@@ -3,105 +3,105 @@ const cakes = [
         name: "Gingerbread Man's Christmas",
         flavor: "Vanilla",
         description:
-            "",
+            "This cake was made for a christmas party.",
         image: "photos/candy.jpg",
-        alt: ""
+        alt: "a cake with gigerbreadmen and candy on it"
     },
     {
         name: "Hungry Cow",
         flavor: "Vanilla",
         description:
-            "",
+            "This cow got a little to hungry and ate the cake brfore the party.",
         image: "photos/cow.jpg",
-        alt: ""
+        alt: "a pink cake with a fondant cow eating it"
     },
     {
         name: "Little Farm Animals",
         flavor: "Chocolate and Vanilla",
         description:
-            "",
+            "These cupcakes where make for a little girl's birthday party.",
         image: "photos/cupcakes.jpg",
-        alt: ""
+        alt: "cupcake decorated to look like farm animals"
     },
     {
         name: "Dinosaur Adventure",
         flavor: "Chocolate",
         description:
-            "",
+            "This cake was made for a little boy who really loves dinosaurs.",
         image: "photos/dino.jpg",
-        alt: ""
+        alt: "a cake decorated with dinosaurs and a waterfall"
     },
     {
         name: "Millie's Puppy Dog",
         flavor: "Strawberry",
         description:
-            "",
+            "Millie really wanted a cake that looked just like her dog.",
         image: "photos/dog.jpg",
-        alt: ""
+        alt: "a cake that looks like a dog"
     },
     {
         name: "Let's Go Fishing",
         flavor: "Vanilla",
         description:
-            "",
+            "This cake was for a boy that just wanted to go fishing for is birthday.",
         image: "photos/fish.jpg",
-        alt: ""
+        alt: "a cake decorated like a fish jumping out of water"
     },
     {
         name: "Golden Year German Chocolate",
         flavor: "German Chocolate",
         description:
-            "",
+            `"I dont care what it looks like, I just want a german chocolate cake."`,
         image: "photos/german.jpg",
-        alt: ""
+        alt: "a german chocolate cake"
     },
     {
         name: "Despicable Me - Gru",
         flavor: "Vanilla",
         description:
-            "",
+            "The boy this cake was made for really wanted to steal the moon.",
         image: "photos/gru.jpg",
-        alt: ""
+        alt: "a cake of Gru from Despicable Me"
     },
     {
         name: `"Icecream" Cake`,
         flavor: "Strawberry and Vanilla",
         description:
-            "",
+            "This cake was for a little girl that didn't want an icecream cake, but she did.",
         image: "photos/icecream.jpg",
-        alt: ""
+        alt: "a cake decorated like an icecream cone"
     },
     {
         name: "Minnie Mouse",
         flavor: "Strawberry",
         description:
-            "",
+            "This cake was for a disney adult.",
         image: "photos/mouse.jpg",
-        alt: ""
+        alt: "a cake decorated like minnie mouse"
     },
     {
         name: "Smiling Disco",
         flavor: "Vanilla",
         description:
-            "",
+            "This cake was for a fun disco birthday party.",
         image: "photos/smile.jpg",
-        alt: ""
+        alt: "a cake with smiling faces and a disco ball"
     },
     {
-        name: "Big Green Tractor",
+        name: "Big Green Combine",
         flavor: "Choclate",
         description:
-            "",
+            `The little boy who this cake was for said, "I want a combine."`,
         image: "photos/tractor.jpg",
-        alt: ""
+        alt: "a cake that looks like a tractor"
     },
     {
         name: "Train down the Mountain",
         flavor: "Chocolate",
         description:
-            "",
+            "Chugga Chugga Choo Choo",
         image: "photos/train.jpg",
-        alt: ""
+        alt: "a cake with a train on it"
     },
 
 ];
