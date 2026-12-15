@@ -384,33 +384,13 @@ header {
    Gallery Page
 ========================= */
 
-.cake_card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-self: center;
-    justify-content: center;
-    max-width: 100%;
-    padding: 3em;
-    background-color: #dfd0dc;
-}
-
-.cake_card img{
-    justify-self: center;
-    max-width: 40%;
-    margin: 3em;
-    border: 8px solid #180934;
-    border-radius: 10%;
-}
-
-/* 
 .page-banner {
-    padding: 3rem 0 2em;
+    padding: 3em 0 2em;
     text-align: center;
 }
 
 .page-banner h1 {
-    margin: 0.5rem 0 1em;
+    margin: 0.5em 0 1em;
 }
 
 .page-banner > p:last-child {
@@ -472,7 +452,126 @@ header {
 
 .gallery-callout p {
     color: var(--light-text);
-} */
+}
+
+/* =========================
+   Gallery Content
+========================= */
+
+.gallery-header {
+    gap: 1em;
+}
+
+.cake-search {
+    margin-top: 3em;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 0.5em;
+    max-width: 90%;
+    min-width: 70%;
+}
+
+.cake-search input {
+    background-color: var(--white);
+    border: 4px solid var(--secondary);
+    border-radius: 2em;
+    color: var(--secondary);
+    min-width: 70%;
+    padding: 0.7em 1em;
+}
+
+.cake-search button {
+    background-color: var(--accent);
+    border: 2px solid var(--accent);
+    border-radius: 2em;
+    color: var(--white);
+    padding: 0.7em 1em;
+}
+
+.cake-search button:hover {
+    background-color: var(--primary);
+    color: var(--secondary);
+}
+
+.gallery-section {
+    margin: 0 auto;
+    max-width: 75em;
+    padding: 1em 4% 3em;
+}
+
+.gallery-heading {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+    margin-bottom: 1.5em;
+    text-align: center;
+}
+
+.gallery-heading h2 {
+    font-size: 2em;
+}
+
+.gallery-heading p {
+    color: var(--light-text);
+    margin: 0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1;
+    gap: 1.5em;
+}
+
+.cake-card {
+    background-color: var(--white);
+    border: 0.3em solid var(--secondary);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.cake-card  .cake-card__image {
+    aspect-ratio: 4/5;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+}
+
+.cake-card__content {
+    padding: 1.25em;
+}
+
+.cake-card__content h2 {
+    font-size: 1.5em;
+    margin-bottom: 0.4em;
+}
+
+.cake-card__flavor {
+    color: var(--accent);
+    font-style: italic;
+    font-weight: bold;
+}
+
+.cake-card__description {
+    color: var(--light-text);
+}
+
+.no-results {
+    color: var(--light-text);
+    font-size: 1.1em;
+    padding: 2em 0;
+    text-align: center;
+}
+
+.visually-hidden {
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    position: absolute;
+    width: 1px;
+}
 
 /* =========================
    Footer
@@ -481,7 +580,7 @@ header {
 .site-footer {
     background-color: var(--secondary);
     color: var(--white);
-    padding: 2.5rem 4% 1em;
+    padding: 2.5em 4% 1em;
 }
 
 .footer-content {
@@ -514,7 +613,7 @@ header {
 .copyright {
     border-top: 1px solid rgba(255, 255, 255, 0.25);
     font-size: 0.85em;
-    margin: 2rem auto 0;
+    margin: 2em auto 0;
     max-width: 75em;
     padding-top: 1em;
     text-align: center;
@@ -548,5 +647,14 @@ header {
     .about-section--reverse .about-content {
         order: 2;
         justify-self: end;
+    }
+
+    .gallery-section {
+        max-width: 80%;
+    }
+
+    .gallery-grid {
+        max-width: 100%;
+        grid-template-columns: repeat(2, 1fr);
     }
 }
