@@ -380,6 +380,18 @@ header {
     margin-top: 0.5em;
 }
 
+.form-message {
+    color: var(--secondary);
+    font-weight: bold;
+    margin: 1rem auto;
+    max-width: 52rem;
+    text-align: center;
+}
+
+.form-message--success {
+    color: var(--accent);
+}
+
 /* =========================
    Gallery Page
 ========================= */
@@ -405,9 +417,9 @@ header {
     padding-bottom: 3em;
 }
 
-.cake_card {
+.cake-card {
     background-color: var(--white);
-    border-radius: 1em;
+    border-radius: 2em;
     box-shadow: var(--shadow);
     overflow: hidden;
 }

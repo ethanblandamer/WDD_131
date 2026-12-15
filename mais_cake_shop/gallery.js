@@ -180,8 +180,4 @@ searchForm.addEventListener("submit", (event) => {
     searchCakes(searchInput.value);
 });
 
-searchInput.addEventListener("input", () => {
-    searchCakes(searchInput.value);
-});
-
 displayCakes(cakes);
