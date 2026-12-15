@@ -283,15 +283,15 @@ header {
 
 .carousel__dots {
     display: flex;
-    gap: 0.5em;
+    gap: 1.4em;
 }
 
 .carousel__dot {
     background-color: var(--border);
     border: none;
     border-radius: 50%;
-    height: 0.7em;
-    width: 0.7em;
+    height: 1.4em;
+    width: 1.4em;
 }
 
 .carousel__dot--active {
